@@ -1,4 +1,4 @@
-                                          # MANUAL DE USUARIO# 
+                                          # MANUAL DE ADMINISTRADOR# 
  # JUEGO DE PACMAN EN DEV C++ # 
 
 ## ## Definición Dev C++. ##
